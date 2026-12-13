@@ -15,6 +15,13 @@
 
 在 VRPLIB 标准算例 `A-n32-k5`（31 客户）与 `P-n16-k8`（15 客户）上运行四组实验，输出 CSV 结果与图表。
 
+## 在线演示
+
+**https://cvrp-aco-demo.app.workbuddy.host/?sharecode=KLY7KSFFSJ**
+
+选择算例与算法变体，点击「运行求解」即可看到路径方案与收敛曲线。服务端就是本目录的
+`web/server.py`（纯标准库，零依赖），前端为单文件 `web/index.html`。
+
 ---
 
 ## 二、环境配置
@@ -51,6 +58,7 @@ code/
 ├── config.py                  # 算例、参数、变体、种子划分（改这里即可复现）
 ├── run_experiments.py         # 实验入口（E1—E4）
 ├── figures/make_figures.m     # MATLAB 脚本：由 CSV 生成 6 张图
+├── web/                       # 在线演示（server.py + index.html，零依赖）
 ├── results/
 │   ├── csv/                   # 实验结果（5 个 CSV）
 │   ├── figures/               # 图表（PDF 矢量 + PNG 300dpi）
