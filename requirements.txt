@@ -1,0 +1,9 @@
+# 本课程设计不依赖任何第三方 Python 包，仅使用标准库：
+#   math, random, csv, json, argparse, statistics, time, pathlib, platform
+#
+# 因此无需 pip install，Python 3.8+ 即可直接运行：
+#   cd code
+#   python run_experiments.py --exp all
+#
+# 图表生成另需 MATLAB（R2020b+），但仅用于可视化；
+# 数值结果全部归档在 results/csv/ 中，无 MATLAB 也可核对。

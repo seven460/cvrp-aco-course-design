@@ -1,0 +1,108 @@
+{
+  "command": "run_experiments.py --exp all",
+  "exp": "all",
+  "quick": false,
+  "started_at": "2026-12-13 17:56:02",
+  "duration_s": 365.25,
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "instances": {
+    "A-n32-k5": {
+      "file": "C:\\Users\\seven\\Desktop\\课程设计\\code\\data\\A-n32-k5.vrp",
+      "best_known": "784",
+      "iterations": "150",
+      "role": "主对比算例"
+    },
+    "P-n16-k8": {
+      "file": "C:\\Users\\seven\\Desktop\\课程设计\\code\\data\\P-n16-k8.vrp",
+      "best_known": "435",
+      "iterations": "100",
+      "role": "规模扩展对比算例"
+    }
+  },
+  "base_params": {
+    "n_ants": 20,
+    "alpha": 1.0,
+    "beta": 3.0,
+    "rho": 0.1,
+    "elite_weight": 1.0,
+    "cw_kappa": 2.0,
+    "q": 1.0
+  },
+  "variants": {
+    "CW": {
+      "kind": "cw",
+      "ls": "none",
+      "label": "CW 节约算法"
+    },
+    "CW+VND": {
+      "kind": "cw",
+      "ls": "vnd",
+      "label": "CW + 变邻域下降"
+    },
+    "ACO": {
+      "kind": "aco",
+      "ls": "none",
+      "init_from_cw": false,
+      "label": "ACO（基础版）"
+    },
+    "ACO+2opt": {
+      "kind": "aco",
+      "ls": "2opt",
+      "init_from_cw": false,
+      "label": "ACO + 2-opt"
+    },
+    "ACO+VND": {
+      "kind": "aco",
+      "ls": "vnd",
+      "init_from_cw": false,
+      "label": "ACO + 变邻域下降"
+    },
+    "ACO+2opt+CWprior": {
+      "kind": "aco",
+      "ls": "2opt",
+      "init_from_cw": true,
+      "label": "ACO + 2-opt + CW 先验"
+    },
+    "ACO+VND+CWprior": {
+      "kind": "aco",
+      "ls": "vnd",
+      "init_from_cw": true,
+      "label": "ACO + VND + CW 先验（最终方案）"
+    }
+  },
+  "final_variant": "ACO+VND+CWprior",
+  "tuning_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_seeds": {
+    "A-n32-k5": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "P-n16-k8": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}
